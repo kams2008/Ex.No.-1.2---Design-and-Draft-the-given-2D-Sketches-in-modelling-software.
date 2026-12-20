@@ -10,33 +10,40 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
+ 1.	Start the sketch: Create a new sketch on the XY plane (Create Sketch, then select the XY plane). The origin is the center of the part.
+
+ <img width="313" height="502" alt="image" src="https://github.com/user-attachments/assets/6a069ce6-2998-46e4-83de-e49f5ead4b08" />
+
+ 2. Add construction lines: Draw a horizontal and a vertical construction line through the origin (press X to toggle construction). These are your mirror axes.
+ 3. Draw the left side hole: Place a circle on the horizontal axis, 70 mm left of the origin. Dimension it Ø30. Add a concentric Ø40 circle around it for the boss.
+ 4. Draw the top-left hole: Place a circle 20 mm to the right of the side hole's center (horizontal dimension 20). Set its vertical distance above the horizontal axis to 50 mm, as in your drawing. By scale
+ the image looks closer to 60, so check this against your source. Dimension it Ø30.
+ 5.Add the top-left boss: Draw a concentric Ø42 circle around that hole.
+ 6.Draw the bottom-left hole: Place it directly below the top-left hole, using the same 20 mm horizontal offset and an equal vertical distance. Add its Ø30 hole and Ø42 boss, or use the Mirror command (Sketch, then Mirror) about the horizontal axis.
+ 7. Draw the central rings: At the origin, draw the concentric circles: the large outer circle (about Ø80), the mid ring, and the inner Ø40 and Ø30 circles. Dimension each one.
+ 8. Draw the first slot: Between the two middle rings, draw a 6 mm wide gap using two lines from the center and the Trim command. This creates one curved slot segment (6.00 mm is the gap width).
+
+<img width="302" height="455" alt="image" src="https://github.com/user-attachments/assets/cd233a16-b6cb-4b60-a34c-d755f511ea9b" />
+
+9. Pattern the slots: Use Circular Pattern (Create, then Circular Pattern) on the slot geometry. Set the quantity to 6 and the angle to 360° to get the six segments around the center.
+10. Draw the outer outline of the left side: Use the Line tool to connect the tangent points of the side boss (Ø40) up to the top boss (Ø42) and down to the bottom boss. Add tangent constraints so the lines touch the circles tangentially.
+11. Add the concave notch: Between the top-left boss and the large central circle, draw an arc (Ø40 radius reference) tangent to both. Use the 3-Point Arc or the Fillet tool, then dimension it.
+12. Repeat the notch at the bottom: Draw the matching tangent arc between the bottom-left boss and the central circle, or mirror it from the top.
+13. Mirror to the right: Select all the left-side geometry (bosses, holes, outline, notches) and use Mirror about the vertical axis. This gives the right side, including the Ø40 side hole.
+14. Clean up and fully constrain: Trim the extra circle segments where the outline meets the bosses. Check that the sketch lines turn black (fully defined) and add any missing dimensions or tangent constraints.
+15. Finish and extrude: Click Finish Sketch. Select the outer profile, then use Extrude (E) to give the plate its thickness. Extrude the holes and slots as cuts if you want them through.
+
+<img width="472" height="272" alt="Screenshot (105)" src="https://github.com/user-attachments/assets/104f6df3-768a-462c-a70d-f4edd649c8c8" />
+
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ 
+<img width="482" height="372" alt="image" src="https://github.com/user-attachments/assets/7dd6b132-8648-44de-9640-1c5c35d6a2f1" />
+
 
  ## OUTPUT
- 
+
+ <img width="557" height="392" alt="image" src="https://github.com/user-attachments/assets/581f51a0-14ce-4066-ba26-f43b0480f477" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
